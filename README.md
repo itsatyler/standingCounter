@@ -1,0 +1,6 @@
+# Standing Counter
+> This was a useless boredom project on a Sunday....
+
+But hey...Protocol uses make this slightly over engineered....
+
+I'll probably add even more  when I get bored again... 🤷🏼‍♂️
